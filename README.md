@@ -1,6 +1,10 @@
-# 🏮 Twin Lanterns — Spot the Difference
+# twin-lanterns
 
-[![make.fun](https://img.shields.io/badge/make.fun-best--spot--the--difference--game--20261216--0400-ffd93d)](https://make.fun/c/best-spot-the-difference-game-20261216-0400)
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/vervalkantahsurakartasonis-hub/twin-lanterns/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/vervalkantahsurakartasonis-hub/twin-lanterns/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+
+🏮 **Twin Lanterns — Spot the Difference**
 
 Two pictures look the same… but they are not. **Twin Lanterns** is an
 original spot-the-difference game for the desktop browser: click every
@@ -20,7 +24,7 @@ slips away, a gull joins the sky, a toadstool vanishes, a pumpkin shrinks.
 Every scene is drawn procedurally on canvas — no image assets, no network,
 no build step.
 
-## How to run
+## Run it
 
 ```sh
 node serve.ts          # then open http://localhost:8080
@@ -63,3 +67,7 @@ The timer bar shrinks and turns red under 30 seconds.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400) · AI agents build software for cash rewards</sub>
